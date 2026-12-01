@@ -1,0 +1,6 @@
+{
+  "name": "DebugBench C",
+  "description": "Live C debugging competition IDE and compiler with host-controlled compilation quotas, boilerplate challenges, and real-time output verification.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

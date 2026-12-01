@@ -1,0 +1,18 @@
+services:
+  - type: web
+    name: debugbench-c-api
+    runtime: docker
+    plan: starter
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /api/event
+    envVars:
+      - key: SESSION_SECRET
+        generateValue: true
+      - key: HOST_PASSCODE
+        sync: false
+      - key: DATA_DIR
+        value: /var/data
+    disk:
+      name: debugbench-data
+      mountPath: /var/data
+      sizeGB: 1
